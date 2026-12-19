@@ -39,11 +39,6 @@ window.addEventListener("DOMContentLoaded", () => {
     form.addEventListener("submit", (e) => {
       e.preventDefault();
 
-      if (scriptURL === "https://script.google.com/macros/s/AKfycbyuCuqZSkLxs_gMNMVrnsjpkz82qtrE0tfbXjRQzzPYQZxx_VWTjl8DBOIiLE_mhvpeVA/exec") {
-        alert("Perhatian: URL Google Apps Script belum diatur di file scripts.js! Silakan ikuti panduan di Laprak untuk menghubungkan ke Google Sheets.");
-        return;
-      }
-
       btnLoading.classList.remove("d-none");
       btnKirim.classList.add("d-none");
 
