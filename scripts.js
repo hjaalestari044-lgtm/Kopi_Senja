@@ -45,7 +45,7 @@ window.addEventListener("DOMContentLoaded", () => {
       const formData = new FormData(form);
       formData.append("form_type", formType);
 
-      fetch(scriptURL, { method: "POST", body: formData })
+      fetch(scriptURL, { method: "POST", mode: "no-cors", body: formData })
         .then((response) => {
           btnLoading.classList.add("d-none");
           btnKirim.classList.remove("d-none");
