@@ -27,7 +27,7 @@ window.addEventListener("DOMContentLoaded", () => {
   // =========================================================================
   // KONEKSI GOOGLE SHEETS (GANTI URL DENGAN URL WEB APP APPS SCRIPT ANDA)
   // =========================================================================
-  const scriptURL = "https://script.google.com/macros/s/AKfycbyuCuqZSkLxs_gMNMVrnsjpkz82qtrE0tfbXjRQzzPYQZxx_VWTjl8DBOIiLE_mhvpeVA/exec";
+  const scriptURL = "https://script.google.com/macros/s/AKfycbx2jFgZLh2n1AnxsozyBKGuaNTTJmmf5XDQlZLXQHqYsDRcZ1zvH08xpfv4kjBJT9wm/exec";
 
   const handleFormSubmit = (formId, formType, btnSendSelector, btnLoadSelector, successMsg) => {
     const form = document.getElementById(formId);
